@@ -8,7 +8,7 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "西格蒙德的个人站点",
+    pageTitle: "作用反作用",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
